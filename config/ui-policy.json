@@ -1,0 +1,14 @@
+{
+  "version": "1.0.0",
+  "requiredLocales": ["en-GB", "ta-IN"],
+  "wcagLevel": "AA",
+  "wcagVersion": "2.2",
+  "keyboardOperable": true,
+  "visibleFocus": true,
+  "screenReaderSupport": true,
+  "reducedMotionSupport": true,
+  "highContrastSupport": true,
+  "rtlSafeLayout": true,
+  "semanticHtmlRequired": true,
+  "clientAuthorisationClaimsTrusted": false
+}
