@@ -1,0 +1,13 @@
+{
+  "version": "1.0.0",
+  "requiredStates": ["default", "hover", "focus", "active", "disabled", "loading", "empty", "error", "success"],
+  "minimumTouchTargetPx": 44,
+  "colourOnlyMeaningForbidden": true,
+  "destructiveActionConfirmation": true,
+  "asyncStatusAnnouncement": true,
+  "formLabelsRequired": true,
+  "errorSummaryRequired": true,
+  "storybookEvidenceRequired": true,
+  "visualRegressionRequired": true,
+  "breakingChangeReviewRequired": true
+}
